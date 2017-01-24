@@ -8,5 +8,5 @@ In the Lab 1 exercise we are going to complete following things:
 
 Topics that are covered in this Tutorial are:
 1. GitHub
-1. ZenHub
-1. Visio
+2. ZenHub
+3. Visio
