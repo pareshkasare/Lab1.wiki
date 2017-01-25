@@ -14,7 +14,7 @@ Topics that are covered in this lab are:
 In the Lab 1 exercise we are going to complete following tasks:
 * Creating a UML class diagram for the "chat application".
 
-\tHere is the UML diagram:
+Here is the UML diagram:
 
 
 * Generate a Burndown chart for Zenhub milestones.
